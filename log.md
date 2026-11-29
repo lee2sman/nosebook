@@ -1,7 +1,7 @@
 ---
 title: Log
 permalink: /log/
-date: 2026-11-17 # Update this when you modify
+date: 2026-11-28 # Update this when you modify
 layout: default
 feed: true 
 lazy_images: true
@@ -10,6 +10,10 @@ lazy_images: true
 # Log
 
 *This is a page for ongoing tiny updates on my projects and research, including technical notes, code, and screenshots of work in progress. You can [subscribe to the RSS feed](https://leetusman.com/nosebook/feed.xml).*
+
+## 2026-11-28
+
+Bumped L5 to v0.2.6 on its website, github and itch. This contains the updated get() function that can grab a whole canvas, offscreen buffer, or individual pixels from these. I also added in some basic error checking and an error message within image() if one accidentally tries to draw something that isn't an image, to make it more clear where the mistake lies. I updated the [get()](https://l5lua.org/reference/get) reference page.
 
 ## 2026-11-27
 
