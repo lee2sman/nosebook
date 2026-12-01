@@ -19,9 +19,25 @@ I'm participating in [DecemberAdventure](https://eli.li/december-adventure) agai
 
 Today is also the 10 year anniversary of the Ghostship warehouse fire, where my friend Jsun and [35 other people passed](https://extras.mercurynews.com/ghostship/). I met Jsun through the experimental music scene, but I'm not sure 100% where - probably somewhere online. Tumblr? Flickr? Myspace? We played shows together in the bay area and I stayed with him when I came up to perform at experimental performance nights. He was a tremendous musician and incredibly generous. A huge loss. 
 
+![Tribute website to Jsun McCarty]({{"/images/log/jsun-site.jpg" | absolute_url}} "A website dedicated to the work of musician Jsun McCarty")  
+*[Tribute website for artist Jsun McCarty](https://leetusman.com/jsun-mccarty)*
+
 Today for the first day of December Adventure 2026 I did some needed maintenance work, going through the [website tribute to Jsun](https://leetusman.com/jsun-mccarty) I built 10 years ago, when I was not particularly experienced with HTML/website design. I had picked a cc-licensed html/css template from [HTML5UP](html5up.net), choosing it because it was simple, didn't require vendored JavaScript, complex CSS preprocessors or externally-hosted assets. Funny how I still value this kind of design, for its resilience. And sure enough, the site still works without having touched it for 10 years. I think if I built a new site today I'd make a different design, but the current design for the archive works fine, so I decided just to fix anything broken, particularly linkrot. I went through all of the links, updated and changing any pages that now lead to 404 messages or are otherwise broken, and I replaced missing pages with archived site copies from the Internet Archive Wayback machine. 
 
 I hope the site lasts a long time. At least another deacde. It's always a good time to listen to Jsun's music. He was massively prolific. There are dozens of albums. Now imagine how much music there would be if we hadn't lost him. I recently picked up 3 of the [Coral Remains](https://coralremains.bandcamp.com/) albums on bandcamp and I recommend listening to them while going through the tribute site [Info and Archive of Jsun McCarty Music Projects](https://leetusman.com/jsun-mccarty/).
+
+Later in the day I completed my NaNoGenMo 2026 project, which is now called 1234 Essential Metal Albums. Code, html output and a pdf file can be found in its [project repo](https://github.com/lee2sman/metal-album-reviews-nanogenmo). NaNoGenMo is an annual tradition of generating "novels" in the month of November. This year I used L5 with L5-tracery, which I forked from lua-tracery last month and made work with Love2d and L5. 
+
+Example generated album:
+
+![Generated metal album review, created in L5]({{"/images/log/metal-album.jpg" | absolute_url}} "A generated metal album, created in L5")  
+*[Screenshot of a generated metal album from 1234 Essential Metal Albums](https://github.com/lee2sman/metal-album-reviews-nanogenmo)*
+
+For the project I found an average generated "album" was 35 - 45 words so I divided 50,000 words by that number, then saw that 1,234 was a nice sounding number, and named the result 1234 Essential Metal Albums.
+
+I think I should put more work into refining the grammar file for this as the sentences don't always make good-enough logical sense. But I feel like this is about as far as I want to go with it right now so it's now online.
+
+Maybe the funniest part of it is that each generated album review has the name of the reviewer. I use the Corpora repository initiated by Darius Kazemi (and that I've contributed to periodically) and found a great list of wrestler names, so that's why you'll occasionally find an album reviewed by Andre the Giant!
 
 ## 2026-11-28
 
