@@ -1,7 +1,7 @@
 ---
 title: Log
 permalink: /log/
-date: 2026-11-28 # Update this when you modify
+date: 2026-12-01 # Update this when you modify
 layout: default
 feed: true 
 lazy_images: true
@@ -10,6 +10,18 @@ lazy_images: true
 # Log
 
 *This is a page for ongoing tiny updates on my projects and research, including technical notes, code, and screenshots of work in progress. You can [subscribe to the RSS feed](https://leetusman.com/nosebook/feed.xml).*
+
+<a id="december-adventure-2026"></a>
+
+## 2026-12-01
+
+I'm participating in [DecemberAdventure](https://eli.li/december-adventure) again this year. It's the 4th year! Here are my past years: [2025](https://leetusman.com/nosebook/log/#december-adventure-2025), [2024](https://leetusman.com/december-adventure-2024/), [2023](https://leetusman.com/december-adventure-2023/). This log you are reading actually grows out of my past participation - since I enjoyed keeping a log of my projects so much in 2024 I just kept it going and started this minilog in January of 2025, which means it's almost the 2-year anniversary of this log. It's also been almost 10 years since I started this current blog, though I've been posting online since February 2010 elsewhere (previously on tumblr), and have had my own websites/domains since 2004.
+
+Today is also the 10 year anniversary of the Ghostship warehouse fire, where my friend Jsun and [35 other people passed](https://extras.mercurynews.com/ghostship/). I met Jsun through the experimental music scene, but I'm not sure 100% where - probably somewhere online. Tumblr? Flickr? Myspace? We played shows together in the bay area and I stayed with him when I came up to perform at experimental performance nights. He was a tremendous musician and incredibly generous. A huge loss. 
+
+Today for the first day of December Adventure 2026 I did some needed maintenance work, going through the [website tribute to Jsun](https://leetusman.com/jsun-mccarty) I built 10 years ago, when I was not particularly experienced with HTML/website design. I had picked a cc-licensed html/css template from [HTML5UP](html5up.net), choosing it because it was simple, didn't require vendored JavaScript, complex CSS preprocessors or externally-hosted assets. Funny how I still value this kind of design, for its resilience. And sure enough, the site still works without having touched it for 10 years. I think if I built a new site today I'd make a different design, but the current design for the archive works fine, so I decided just to fix anything broken, particularly linkrot. I went through all of the links, updated and changing any pages that now lead to 404 messages or are otherwise broken, and I replaced missing pages with archived site copies from the Internet Archive Wayback machine. 
+
+I hope the site lasts a long time. At least another deacde. It's always a good time to listen to Jsun's music. He was massively prolific. There are dozens of albums. Now imagine how much music there would be if we hadn't lost him. I recently picked up 3 of the [Coral Remains](https://coralremains.bandcamp.com/) albums on bandcamp and I recommend listening to them while going through the tribute site [Info and Archive of Jsun McCarty Music Projects](https://leetusman.com/jsun-mccarty/).
 
 ## 2026-11-28
 
