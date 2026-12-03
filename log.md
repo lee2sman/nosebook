@@ -13,6 +13,13 @@ lazy_images: true
 
 <a id="december-adventure-2026"></a>
 
+## 2026-12-02
+
+I had office hours and taught for 4 hours today. It was the last day of the semester for Programming Games and students were working on their final game projects, mostly platformers. I taught a bit about procedural generation for level design and showed some demos. While helping some students I demonstrated how to procedurally generate organic shapes for a platformer, and then I ended up continuing to work on it during my train ride home. Then at home I kept working further until I got a demo and I uploaded [Mushrat Escape](https://notapipe.itch.io/mushrat-escape) to Itch, warts and all. 
+
+![a procedurally generated level in Mushrat Escape]({{"/images/log/mushrat.jpg" | absolute_url}} "a procedurally-generated platform level in Mushrat Escape")  
+*a procedurally-generated level in [Mushrat Escape](https://notapipe.itch.io/mushrat-escape)*
+
 ## 2026-12-01
 
 I'm participating in [DecemberAdventure](https://eli.li/december-adventure) again this year. It's the 4th year! Here are my past years: [2025](https://leetusman.com/nosebook/log/#december-adventure-2025), [2024](https://leetusman.com/december-adventure-2024/), [2023](https://leetusman.com/december-adventure-2023/). This log you are reading actually grows out of my past participation - since I enjoyed keeping a log of my projects so much in 2024 I just kept it going and started this minilog in January of 2025, which means it's almost the 2-year anniversary of this log. It's also been almost 10 years since I started this current blog, though I've been posting online since February 2010 elsewhere (previously on tumblr), and have had my own websites/domains since 2004.
