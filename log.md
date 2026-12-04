@@ -1,7 +1,7 @@
 ---
 title: Log
 permalink: /log/
-date: 2026-12-01 # Update this when you modify
+date: 2026-12-03 # Update this when you modify
 layout: default
 feed: true 
 lazy_images: true
@@ -12,6 +12,12 @@ lazy_images: true
 *This is a page for ongoing tiny updates on my projects and research, including technical notes, code, and screenshots of work in progress. You can [subscribe to the RSS feed](https://leetusman.com/nosebook/feed.xml).*
 
 <a id="december-adventure-2026"></a>
+
+## 2026-12-03
+
+![snowshrooms screensaver]({{"/images/log/snow2.jpg" | absolute_url}} "procedurally-generated snow-covered platforms and falling snow")  
+
+I had office hours, ran some errands, then a long train ride. I implemented basically a similar project to yesterday's procedurally generated platform terrain but coded it in L5 today. I finished it up in the evening, added interactivity (generate new snow, change the wind, add more snowmen (snow-people?). The [snowshrooms](https://notapipe.itch.io/snowshrooms-screensaver) screensaver is now up on Itch.io.
 
 ## 2026-12-02
 
