@@ -1,7 +1,7 @@
 ---
 title: Log
 permalink: /log/
-date: 2026-12-03 # Update this when you modify
+date: 2026-12-04 # Update this when you modify
 layout: default
 feed: true 
 lazy_images: true
@@ -12,6 +12,10 @@ lazy_images: true
 *This is a page for ongoing tiny updates on my projects and research, including technical notes, code, and screenshots of work in progress. You can [subscribe to the RSS feed](https://leetusman.com/nosebook/feed.xml).*
 
 <a id="december-adventure-2026"></a>
+
+## 2026-12-04
+
+School meetings and holiday day today. Cooking and not much coding or artmaking today, though I did try a few edits to yesterday's snowshrooms project. I didn't keep it however. In the evening I tested out an alternative website build system for L5, using [properdocs](https://properdocs.org/), a fork of mkdocs, with [materialx](https://github.com/jaywhj/mkdocs-materialx), a fork of material for mkdocs. The goal was to see if these could be a drop-in replacement for the current site ssg and theme. In short, yes, it immediately worked. Will these be good longterm? Hard to say but I am feeling cautious. They each only have one maintainer, are recent forks, and have no clear anti-LLM policy. But at the very least, it's good to know there is something that works to take us through for a while if mkdocs breaks.
 
 ## 2026-12-03
 
