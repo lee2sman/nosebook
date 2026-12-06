@@ -13,6 +13,12 @@ lazy_images: true
 
 <a id="december-adventure-2026"></a>
 
+## 2026-12-05
+
+Worked on trying to replicate aspects of Marcel Duchamp's [Anemic Cinema](https://www.youtube.com/watch?v=mi-4P5bOlNs) (1926) that I saw recently at MOMA. 
+
+![rotating nested circles]({{"/images/log/duchamp-cinema.jpg" | absolute_url}} "rotating nested circles")  
+
 ## 2026-12-04
 
 School meetings and holiday day today. Cooking and not much coding or artmaking today, though I did try a few edits to yesterday's snowshrooms project. I didn't keep it however. In the evening I tested out an alternative website build system for L5, using [properdocs](https://properdocs.org/), a fork of mkdocs, with [materialx](https://github.com/jaywhj/mkdocs-materialx), a fork of material for mkdocs. The goal was to see if these could be a drop-in replacement for the current site ssg and theme. In short, yes, it immediately worked. Will these be good longterm? Hard to say but I am feeling cautious. They each only have one maintainer, are recent forks, and have no clear anti-LLM policy. But at the very least, it's good to know there is something that works to take us through for a while if mkdocs breaks.
