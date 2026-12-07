@@ -1,7 +1,7 @@
 ---
 title: Log
 permalink: /log/
-date: 2026-12-04 # Update this when you modify
+date: 2026-12-06 # Update this when you modify
 layout: default
 feed: true 
 lazy_images: true
@@ -12,6 +12,10 @@ lazy_images: true
 *This is a page for ongoing tiny updates on my projects and research, including technical notes, code, and screenshots of work in progress. You can [subscribe to the RSS feed](https://leetusman.com/nosebook/feed.xml).*
 
 <a id="december-adventure-2026"></a>
+
+## 2026-12-06
+
+On Amtrak train ride today I worked on a *flatgame* maker in L5. I implemented fullscreen/windowed mode, image sprite import/drag and drop, sprite (re)positioning, sprite resizing, player selection and player movement. Still lots to do. It's starting to take shape.
 
 ## 2026-12-05
 
