@@ -13,6 +13,10 @@ lazy_images: true
 
 <a id="december-adventure-2026"></a>
 
+## 2026-12-07
+
+I worked with a bunch of students on their final project for Drawing, Moving and Seeing with Code. In the evening I continued work on the flatgame maker, adding in some icons, the ability to rotate, and some bug fixes.
+
 ## 2026-12-06
 
 On Amtrak train ride today I worked on a *flatgame* maker in L5. I implemented fullscreen/windowed mode, image sprite import/drag and drop, sprite (re)positioning, sprite resizing, player selection and player movement. Still lots to do. It's starting to take shape.
