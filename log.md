@@ -1,7 +1,7 @@
 ---
 title: Log
 permalink: /log/
-date: 2026-12-06 # Update this when you modify
+date: 2026-12-08 # Update this when you modify
 layout: default
 feed: true 
 lazy_images: true
@@ -12,6 +12,12 @@ lazy_images: true
 *This is a page for ongoing tiny updates on my projects and research, including technical notes, code, and screenshots of work in progress. You can [subscribe to the RSS feed](https://leetusman.com/nosebook/feed.xml).*
 
 <a id="december-adventure-2026"></a>
+
+## 2026-12-08
+
+I did some prepr for the L5 Contributors Conference. In the evening I hosted the Permacomputing NYC meetup with Soft Circuits as guest speakers. 
+
+I've been working a bit on the the Flatgame maker software in L5 for DecemberAdventure. It now has drag and drop implemented for audio in addition to images. Dropping a mp3 or wav sets the soundtrack. There are now 2 modes in the flatgame maker: edit and play, with a button to switch between. If you click and switch to play the soundtrack begins playing, the individual image UI buttons disappear. If you click to switch back to edit the soundtrack stops and buttons reappear. I have a 'rotate' option for each image. And I refactored the code a bit to squash some bugs. I started planning a bit of a DSL for exporting and importing individual flatgames into the flatgame maker software.
 
 ## 2026-12-07
 
