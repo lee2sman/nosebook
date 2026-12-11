@@ -1,7 +1,7 @@
 ---
 title: Log
 permalink: /log/
-date: 2026-12-08 # Update this when you modify
+date: 2026-12-10 # Update this when you modify
 layout: default
 feed: true 
 lazy_images: true
@@ -12,6 +12,12 @@ lazy_images: true
 *This is a page for ongoing tiny updates on my projects and research, including technical notes, code, and screenshots of work in progress. You can [subscribe to the RSS feed](https://leetusman.com/nosebook/feed.xml).*
 
 <a id="december-adventure-2026"></a>
+
+## 2026-12-10
+
+Today was my last in-person class of the semester. We had a Flux Factory field trip to visit NYC Resistor and see work-in-progress by Ranjit.
+
+In the evening I worked on the flatgame maker software and added a preliminary collision detection algo (using the dist() function) and a collider toggle. I thought my life would be easier with circle/circle detection but that won't really cut it for these rotated quads. I'll need to review its implementation in the [Collision Detection](https://leetusman.com/CollisionDetection/) book by Jeff.
 
 ## 2026-12-09
 
