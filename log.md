@@ -1,7 +1,7 @@
 ---
 title: Log
 permalink: /log/
-date: 2026-12-10 # Update this when you modify
+date: 2026-12-11 # Update this when you modify
 layout: default
 feed: true 
 lazy_images: true
@@ -12,6 +12,14 @@ lazy_images: true
 *This is a page for ongoing tiny updates on my projects and research, including technical notes, code, and screenshots of work in progress. You can [subscribe to the RSS feed](https://leetusman.com/nosebook/feed.xml).*
 
 <a id="december-adventure-2026"></a>
+
+## 2026-12-11
+
+I worked on porting Jeff Thompson's Collision Detection example of Polygon/Polygon overlapping to L5, which I'll be applying in the flatgame builder I'm working on.
+
+![polygon/polygon overlapping example showing a blue pentagon and a polygon shape]({{"/images/log/polygon-collision.jpg" | absolute_url}} "polygon collision example")  
+
+Later this winter I may port Jeff's whole book to L5 and make it an available collision detection library.
 
 ## 2026-12-10
 
