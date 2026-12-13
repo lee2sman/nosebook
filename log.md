@@ -13,6 +13,10 @@ lazy_images: true
 
 <a id="december-adventure-2026"></a>
 
+## 2026-12-12
+
+Visited Larpa to prep for L5 Contributors Conference Sunday. In afternoon/evening I visited the Synth Library NYC 5 year anniversary festival at Nowadays. In the later evening I worked on finishing up polygon collision detectionin prep for adding it to the flatgame maker software I'm working on. I got pretty stuck for a bit on trying to figure out how to know the vertices of a randomly placed and sized and rotated rectangle, but found some really [old forum posts](https://stackoverflow.com/questions/622140/calculate-bounding-box-coordinates-from-a-rotated-rectangle) that helped clarify things, combining that knowledge with Jeff's polygon collision detection algorithms tutorial so that I could implement in L5.
+
 ## 2026-12-11
 
 I worked on porting Jeff Thompson's Collision Detection example of Polygon/Polygon overlapping to L5, which I'll be applying in the flatgame builder I'm working on.
