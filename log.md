@@ -13,6 +13,18 @@ lazy_images: true
 
 <a id="december-adventure-2026"></a>
 
+## 2026-12-14
+
+Yesterday we held the L5 Contributors Conference to great success! Today I [posted a report](https://notapipe.itch.io/l5/devlog/1862223/report-from-the-l5-contributors-conference-december-2026). Discussions were so positive and the community is healthy! I'm so excited to collaborate with these folks in the months (years?!) ahead. There are so many plans in the works.
+
+In the evening, my laptop died! The screen sputtered, the power failed, couldn't restart it. Really bad! Thankfully I am really good about backups so I don't think I lost any work. I'm working from my desktop studio computer now.
+
+Today was lots of end of semester school work, checking out the student final projects in Drawing, Moving and Seeing with Code. There are some great student projects and games. I was so pleased. 
+
+![album cover showing inversion filter on closeup and distorted skewed images of synths]({{"/images/log/album-generator1.jpg" | absolute_url}} "close-up image distorted and filtered showing synths")  
+
+In the evening I worked on an album cover generator for the upcoming twin albums with Jayrope that we recorded last summer in Berlin.
+
 ## 2026-12-12
 
 Visited Larpa to prep for L5 Contributors Conference Sunday. In afternoon/evening I visited the Synth Library NYC 5 year anniversary festival at Nowadays. In the later evening I worked on finishing up polygon collision detectionin prep for adding it to the flatgame maker software I'm working on. I got pretty stuck for a bit on trying to figure out how to know the vertices of a randomly placed and sized and rotated rectangle, but found some really [old forum posts](https://stackoverflow.com/questions/622140/calculate-bounding-box-coordinates-from-a-rotated-rectangle) that helped clarify things, combining that knowledge with Jeff's polygon collision detection algorithms tutorial so that I could implement in L5.
