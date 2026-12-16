@@ -1,7 +1,7 @@
 ---
 title: Log
 permalink: /log/
-date: 2026-12-11 # Update this when you modify
+date: 2026-12-16 # Update this when you modify
 layout: default
 feed: true 
 lazy_images: true
@@ -12,6 +12,33 @@ lazy_images: true
 *This is a page for ongoing tiny updates on my projects and research, including technical notes, code, and screenshots of work in progress. You can [subscribe to the RSS feed](https://leetusman.com/nosebook/feed.xml).*
 
 <a id="december-adventure-2026"></a>
+
+## 2026-12-16
+
+New twin albums out! with jayrope.
+
+[Wampelei](https://jayrope.bandcamp.com/album/wampelei)
+
+[Belly-shaking](https://exquisitecorp.bandcamp.com/album/belly-shaking)
+
+
+![Abstract image with gold, black, green]({{"/images/log/wampelei.jpg" | absolute_url}} "Wampelei album cover")  
+*[Wampelei](https://jayrope.bandcamp.com/album/wampelei) album cover, with music selected by ExquisiteCorp*
+
+![Abstract image with gold, purple, black]({{"/images/log/belly-shaking.jpg" | absolute_url}} "Belly-shaking album cover")  
+*[Belly-shaking](https://exquisitecorp.bandcamp.com/album/belly-shaking) album cover, with music selected by jayrope*
+
+> An artist-programmer professor from Brooklyn and a player-composer from Berlin meet online on the Fediverse, sharing music. Later they meet in person with their modular synths in Berlin and record almost 2 1/2 hours across two summer afternoons with breaks for tea, coffee, and conversation. It sounded great, so why not publish it? Now with 6400 kilometers distance between them a practical decision is made: to give their work some structure they each make selections from the original jam recordings, producing two related but unique twin albums. The musicians don't listen to each other's selections until the moment of the final stage readying for release, thus preserving their surprise and joy. And now that moment passes to you.
+
+Recorded August 2026
+
+The album cover artwork was produced through passing back and forth processed image files between the artists, starting as photographs, manipulated through manual image editing (Jayrope) and procedurally-generated creative coding with [L5](https://l5lua.org) (ExquisiteCorp).
+
+ExquisiteCorp presents jayrope's version on [https://exquisitecorp.bandcamp.com/album/belly-shaking](https://exquisitecorp.bandcamp.com/album/belly-shaking) and jayrope presents ExquisiteCorp's on [https://jayrope.bandcamp.com/album/wampelei](https://jayrope.bandcamp.com/album/wampelei).
+
+credits
+
+Sounds adjusted by Ian Kristof at Echo Coordinate. Berlin, DE.
 
 ## 2026-12-14
 
