@@ -1,7 +1,7 @@
 ---
 title: Log
 permalink: /log/
-date: 2026-12-16 # Update this when you modify
+date: 2026-12-20 # Update this when you modify
 layout: default
 feed: true 
 lazy_images: true
@@ -12,6 +12,17 @@ lazy_images: true
 *This is a page for ongoing tiny updates on my projects and research, including technical notes, code, and screenshots of work in progress. You can [subscribe to the RSS feed](https://leetusman.com/nosebook/feed.xml).*
 
 <a id="december-adventure-2026"></a>
+
+## 2026-12-20
+
+I'm in LA. I've visited the beach. I'm visiting friends.
+
+I set up my grad school Macbook Air laptop (11 years old) with antiX linux, which I'm a [huge fan](https://leetusman.com/nosebook/fixing-macbook-trackpad-antix) of lately. I've also purchased a used more recent machine that should arrive hopefully before the new year that's actually a double of the machine I owned that died so hopefully I can just move my hard drive over to it. In the meantime I'm really happy with this older computer. It's compact and with antiX it runs super fast. You can't tell it's a decade old! Especially with using Vim (classic), the lightweight i3wm and L5 which is itself super lightweight.
+
+![abstract textured blocks]({{"/images/log/airports.jpg" | absolute_url}} "abstract textured blocks")  
+*generated visuals to accompany the music for airports work*
+
+Today I ported over a p5.js project to L5 that I made 7 years ago that is essentially a 'version' of Eno's music for airports, even using the original tape samples but with my own visual blocks that are procedurally generated to accompany it, reminiscent of Bloom or Thursday Afternoon or other Eno style program. The change to working on sound is due to kicking off a thread where several of us are discussing building out the L5 sound library. But I do want to get back to trying to finish up the flatgame maker.
 
 ## 2026-12-16
 
