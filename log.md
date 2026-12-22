@@ -13,9 +13,15 @@ lazy_images: true
 
 <a id="december-adventure-2026"></a>
 
+## 2026-12-21
+
+I worked on a *no-input mixing board* setup using the Koma Field Kit, Zoom multistomp and H5 recorder today. I did some recording. I'll likely record a number of recordings and studio edits.
+
+Hiking earlier today in Elysian and yesterday in Griffith Park. A visit to one of my favorite taco spots on the eastside by day, and to koreatown in the evening.
+
 ## 2026-12-20
 
-I'm in LA. I've visited the beach. I'm visiting friends.
+I'm in LA. I've visited the beach so far and I'm visiting friends.
 
 I set up my grad school Macbook Air laptop (11 years old) with antiX linux, which I'm a [huge fan](https://leetusman.com/nosebook/fixing-macbook-trackpad-antix) of lately. I've also purchased a used more recent machine that should arrive hopefully before the new year that's actually a double of the machine I owned that died so hopefully I can just move my hard drive over to it. In the meantime I'm really happy with this older computer. It's compact and with antiX it runs super fast. You can't tell it's a decade old! Especially with using Vim (classic), the lightweight i3wm and L5 which is itself super lightweight.
 
