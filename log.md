@@ -13,6 +13,14 @@ lazy_images: true
 
 <a id="december-adventure-2026"></a>
 
+## 2026-12-23 
+
+During the day I visited ICA LA to see the Carl Cheng retrospective with C and their friend. We also visited some galleries and restaurants.
+
+![laptop repair - moving a hard drive from one machine to the other]({{"/images/log/laptop-repair.jpg" | absolute_url}} "laptop repair")  
+
+In the evening my new (old) laptop I ordered arrived. I removed the base plate on both, disconnected the batteries, drained the batteries, removed the hard drive from my old machine and placed it into the new machine, then restarted. I had to modify the BIOS but in a couple minutes I booted into my new machine and all is well. And now I have twice the RAM and a touchscreen.
+
 ## 2026-12-22
 
 I worked on the flatgame maker in the AM and solved the bugs that had been bothering me: I had been using the wrong rotation (degrees, without converting to radians). I also wasn't correctly checking the next space over when a character was moving. But it's solved now, Collisions DONE. I also added in the ability to rotate left OR right. Only having one-way rotation had been driving me a bit mad. Next I'll turn to work on the animation system. 
