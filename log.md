@@ -1,7 +1,7 @@
 ---
 title: Log
 permalink: /log/
-date: 2026-12-20 # Update this when you modify
+date: 2026-12-25 # Update this when you modify
 layout: default
 feed: true 
 lazy_images: true
@@ -12,6 +12,14 @@ lazy_images: true
 *This is a page for ongoing tiny updates on my projects and research, including technical notes, code, and screenshots of work in progress. You can [subscribe to the RSS feed](https://leetusman.com/nosebook/feed.xml).*
 
 <a id="december-adventure-2026"></a>
+
+## 2026-12-25
+
+Work continues on the flatgame maker. Between yesterday and today I implemented an initial drag-and-drop system for adding animations to an object, showing it with a UI element that visually indicates the total number of animation frames and displays the animation. Clicking an object's remove button will remove an animation frame if there is more than one image, or otherwise removes the entire image. I also implemented preserving a player's coordinators when switching to play mode so that after playing a game and switching back it jumps to the initial coordinates. 
+
+![MS Paint-like image showing a mockup of image objects in the flatgame maker. The upper left object has multiple animation frames, indicated by multiple red rectangle frames]({{"/images/log/ui-mockup.jpg" | absolute_url}} "UI mockup sketch")  
+
+When I was trying to figure out the UI for displaying an object that has additional animation frames I made this sketch in JS Paint.
 
 ## 2026-12-23 
 
