@@ -13,6 +13,12 @@ lazy_images: true
 
 <a id="december-adventure-2026"></a>
 
+## 2026-12-29
+
+I visited The Getty with B.
+
+In the evening I finished up loading / saving functionality for the Flatgame Maker. I am THIS close to being able to make some games to test the tool out but unfortunately I forgot to implement a way to scroll/navigate the canvas in edit mode so I'll concentrate on that next.
+
 ## 2026-12-28
 
 I created a simple save system for the flatgame maker that saves files and a gamefile locally. I'm trying to complete a *MVP* by the end of this month, so next I will work on building the game loader, followed by some debugging/refactoring and then building some simple flatgames with the tool.
