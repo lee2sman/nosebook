@@ -1,7 +1,7 @@
 ---
 title: Log
 permalink: /log/
-date: 2026-12-28 # Update this when you modify
+date: 2026-12-30 # Update this when you modify
 layout: default
 feed: true 
 lazy_images: true
@@ -12,6 +12,13 @@ lazy_images: true
 *This is a page for ongoing tiny updates on my projects and research, including technical notes, code, and screenshots of work in progress. You can [subscribe to the RSS feed](https://leetusman.com/nosebook/feed.xml).*
 
 <a id="december-adventure-2026"></a>
+
+## 2026-12-30
+
+I have worked diligently each day this month, working to build a first version of the Flatgame Maker software and today I achieved my goal of producing an *MVP*, a first complete demo of the software capable of creating, editing, exporting and distributing a flatgame. It was a rain day in LA so I stayed in and finished up the last remaining big challenge that needed to be completed, then built a first flatgame with the tool. The goal of this thing was to make a standalone tool for creating and distributing flatgames, no Unity or coding knowledge required. This is a drag-and-drop tool for quickly adding assets to a 2d gameworld, creating animations, adding a soundtrack, adding collision detection, rotating images, resizing, etc. You can click to save, and the program automatically opens the last save, or any distributed game file bundled with the program. Today I fixed the last remaining basic issue of allowing dragging/panning, which allows creating (theoretically) infinitely larger gameworlds. I built up a little flatgame that gives a tour of anti-style graffiti in East Berlin, then had visiting friend S., who works in games and animation, playtest it. It was super fun to use the tool, especially with my new touchscreen, which makes scrolling easier. Finally, I tested out distributing a standalone game. I'll spend more time on bug fixes and polishing before creating a version 1 for distribution via itch.
+
+![Flatgame Maker software showing a selected image object in the graffiti flatgame]({{"/images/log/flatgame-maker-graff.jpg" | absolute_url}} "Flatgame Maker software running showing a graffiti game in the editor")  
+*Flatgame Maker software showing the editing window with title Berlin graff tour, and various image objects added. The selected image asset is surrounded in red, and has UI buttons.*
 
 ## 2026-12-29
 
